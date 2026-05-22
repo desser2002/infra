@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#System
+.env
+*.local
+docker-compose.override.yml
